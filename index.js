@@ -1,5 +1,5 @@
 $("#easel").click(function() { 
-    window.location.href = ;
+    window.location.href = "painting.html";
 });
 
 $("#table").click(function() {

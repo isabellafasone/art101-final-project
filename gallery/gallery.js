@@ -1,7 +1,8 @@
 
 const currentIndexes = {
 eytan: 0,
-dylan: 0
+dylan: 0,
+issy: 0
 };
 
 function moveSlide(artist, direction) {
