@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control a sound</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="control-sound.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="control-sound.js" defer></script>
+</head>
+
+<body>
+    <div id="control-sound1">
+        <p><img src="images/motzart.jpeg">
+            Motzart: Piano Quartet in G Minor
+        </p>
+        <audio id="sound" src="music/ES_Mozart_ Piano Quartet in G Minor, K. 478_ III. Rondo - Eric Jacobsen (5min).wav" preload="metadata"></audio>
+        <div class="controls">
+            <button id="play-button" type="button">Play</button>
+            <button id="pause-button" type="button">Pause</button>
+            <button id="stop-button" type="button">Stop</button>
+        </div>
+        <p id="status" aria-live="polite">Not playing.</p>
+    </div>
+    <div id="control-sound2">
+        <p><img src="images/motzartconcerto.jpeg">
+            Motzart: Piano Concerto No. 23 in A Major
+        </p>
+        <audio id="sound" src="music/ES_Mozart_ Piano Concerto No. 23 in A major, K. 488_ III. Allegro assai - Mira Ma (5min).wav" preload="metadata"></audio>
+        <div class="controls">
+            <button id="play-button" type="button">Play</button>
+            <button id="pause-button" type="button">Pause</button>
+            <button id="stop-button" type="button">Stop</button>
+        </div>
+        <p id="status" aria-live="polite">Not playing.</p>
+    </div>
+    <div id="control-sound3">
+        <p><img src="images/motzarttrio.jpeg">
+            Motzart: Piano Trio in B-Flat Major
+        </p>
+        <audio id="sound" src="music/ES_Mozart_ Piano Trio in B-Flat Major, K. 502_ I. Allegro - Eric Jacobsen (5min).wav" preload="metadata"></audio>
+        <div class="controls">
+            <button id="play-button" type="button">Play</button>
+            <button id="pause-button" type="button">Pause</button>
+            <button id="stop-button" type="button">Stop</button>
+        </div>
+        <p id="status" aria-live="polite">Not playing.</p>
+    </div>
+</body>
+
+</html>
