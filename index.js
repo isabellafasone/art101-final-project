@@ -28,6 +28,7 @@ $("#sound").on("ended", function () {
     $("#status").text("Finished.");
 });
 
+//clickables//
 $("#easel").click(function() { 
     window.location.href = "painting.html";
 });

@@ -1,3 +1,48 @@
+/* music */
+* {
+    box-sizing: border-box;
+}
+
+#control-sound2 {
+    margin: 24px;
+    font-family: "Fredoka";
+    color: #333;
+    background: rgb(255, 255, 255);
+}
+
+#control-sound2 p {
+    line-height: 1.5;
+}
+
+button {
+    padding: 10px 16px;
+    border: 1px solid #888;
+    border-radius: 20px;
+    background: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#status {
+    margin-top: 24px;
+}
+
+#control-sound2 img {
+    width: 100px;
+}
+
+#control-sound2 {
+    background-color: rgb(229, 223, 208);
+    padding: 20px;
+    margin: 40px;
+}
+
 * {
 box-sizing: border-box;
 margin: 0;
@@ -85,3 +130,4 @@ left: 10px;
 .next {
 right: 10px;
 }
+

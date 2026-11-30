@@ -9,69 +9,84 @@
   <script src="gallery.js" defer></script>
 </head>
 
-  <body>
-
-    <h1>Welcome to Our Art Gallery</h1>
-
-    <div class="gallery">
-
-      <section class="artist-section">
-        <h2>Eytan's Art Gallery</h2>
-
-        <div class="slider-container">
-          <div class="slider-track" id="eytan-track">
-
-            <img src="images/eytan1.jpg" alt="Eytan artwork 1">
-            <img src="images/eytan2.jpg" alt="Eytan artwork 2">
-            <img src="images/eytan3.jpg" alt="Eytan artwork 3">
-            <img src="images/eytan4.jpg" alt="Eytan artwork 4">
-
-          </div>
-
-          <button class="btn prev" onclick="moveSlide('eytan', -1)">&#10094;</button>
-          <button class="btn next" onclick="moveSlide('eytan', 1)">&#10095;</button>
-        </div>
-
-      </section>
-
-      <section class="artist-section">
-        <h2>Dylan's Art Gallery</h2>
-
-        <div class="slider-container">
-          <div class="slider-track" id="dylan-track">
-
-            <img src="images/dylan1.jpg" alt="Dylan artwork 1">
-            <img src="images/dylan2.jpg" alt="Dylan artwork 2">
-            <img src="images/dylan3.jpg" alt="Dylan artwork 3">
-
-          </div>
-
-          <button class="btn prev" onclick="moveSlide('dylan', -1)">&#10094;</button>
-          <button class="btn next" onclick="moveSlide('dylan', 1)">&#10095;</button>
-        </div>
-
-      </section>
-
-      <section class="artist-section">
-        <h2>Issy's Art Gallery</h2>
-
-        <div class="slider-container">
-          <div class="slider-track" id="issy-track">
-
-            <img src="images/issy1.jpg" alt="Issy artwork 1">
-            <img src="images/issy2.jpg" alt="Issy artwork 2">
-            <img src="images/issy3.jpg" alt="Issy artwork 3">
-
-          </div>
-
-          <button class="btn prev" onclick="moveSlide('issy', -1)">&#10094;</button>
-          <button class="btn next" onclick="moveSlide('issy', 1)">&#10095;</button>
-        </div>
-
-      </section>
-
+<body>
+  
+  <div id="control-sound2">
+    <p><img src="images/motzart copy.jpeg">
+      Motzart: Piano Concerto No. 23 in A Major
+    </p>
+    <audio id="sound"
+      src="music/ES_Mozart_ Piano Concerto No. 23 in A major, K. 488_ III. Allegro assai - Mira Ma (5min) copy.wav"
+      preload="metadata"></audio>
+    <div class="controls">
+      <button id="play-button" type="button">Play</button>
+      <button id="pause-button" type="button">Pause</button>
+      <button id="stop-button" type="button">Stop</button>
     </div>
+    <p id="status" aria-live="polite">Not playing.</p>
+  </div>
 
-  </body>
+  <h1>Welcome to Our Art Gallery</h1>
 
-  </html>
+  <div class="gallery">
+
+    <section class="artist-section">
+      <h2>Eytan's Art Gallery</h2>
+
+      <div class="slider-container">
+        <div class="slider-track" id="eytan-track">
+
+          <img src="images/eytan1.jpg" alt="Eytan artwork 1">
+          <img src="images/eytan2.jpg" alt="Eytan artwork 2">
+          <img src="images/eytan3.jpg" alt="Eytan artwork 3">
+          <img src="images/eytan4.jpg" alt="Eytan artwork 4">
+
+        </div>
+
+        <button class="btn prev" onclick="moveSlide('eytan', -1)">&#10094;</button>
+        <button class="btn next" onclick="moveSlide('eytan', 1)">&#10095;</button>
+      </div>
+
+    </section>
+
+    <section class="artist-section">
+      <h2>Dylan's Art Gallery</h2>
+
+      <div class="slider-container">
+        <div class="slider-track" id="dylan-track">
+
+          <img src="images/dylan1.jpg" alt="Dylan artwork 1">
+          <img src="images/dylan2.jpg" alt="Dylan artwork 2">
+          <img src="images/dylan3.jpg" alt="Dylan artwork 3">
+
+        </div>
+
+        <button class="btn prev" onclick="moveSlide('dylan', -1)">&#10094;</button>
+        <button class="btn next" onclick="moveSlide('dylan', 1)">&#10095;</button>
+      </div>
+
+    </section>
+
+    <section class="artist-section">
+      <h2>Issy's Art Gallery</h2>
+
+      <div class="slider-container">
+        <div class="slider-track" id="issy-track">
+
+          <img src="images/issy1.jpg" alt="Issy artwork 1">
+          <img src="images/issy2.jpg" alt="Issy artwork 2">
+          <img src="images/issy3.jpg" alt="Issy artwork 3">
+
+        </div>
+
+        <button class="btn prev" onclick="moveSlide('issy', -1)">&#10094;</button>
+        <button class="btn next" onclick="moveSlide('issy', 1)">&#10095;</button>
+      </div>
+
+    </section>
+
+  </div>
+
+</body>
+
+</html>
