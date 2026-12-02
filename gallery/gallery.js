@@ -1,3 +1,4 @@
+// music //
 // jQuery returns a collection; [0] gets the audio element itself.
 let sound = $("#sound")[0];
 
@@ -28,7 +29,7 @@ $("#sound").on("ended", function () {
 });
 
 
-//gallery//
+// gallery //
 const currentIndexes = {
 eytan: 0,
 dylan: 0,
