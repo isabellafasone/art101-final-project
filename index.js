@@ -29,7 +29,7 @@ $("#sound").on("ended", function () {
 });
 
 
-//clickables//
+// clickables //
 $("#easel").click(function() { 
     window.location.href = "painting.html";
 });
@@ -38,26 +38,20 @@ $("#table").click(function() {
     window.location.href = "gallery/gallery.html";
 });
 
-
  // light turns on and off
-
 let lightsOn = true;
 
 
-// hover over light
-
+// hover over light //
 $("#light").hover(
-
+    
     function() {
-
         if (lightsOn === true) {
             $("#hover-text").text("Turn Off the Lights");
         } else {
             $("#hover-text").text("Turn On the Lights");
         }
-
         $(this).css("filter", "brightness(1)");
-
     },
 
     function() {
@@ -71,8 +65,7 @@ $("#light").hover(
 );
 
 
-// click light
-
+// click light //
 $("#light").click(function() {
 
     lightsOn = !lightsOn;
@@ -88,8 +81,7 @@ $("#light").click(function() {
 });
 
 
- // hover over first easel
-
+ // hover over first easel //
 $("#easel").hover(
 
     function() {
@@ -110,8 +102,7 @@ $("#easel").hover(
 
 );
 
-// hover over second easel
-
+// hover over second easel //
 $("#easel2").hover(
 
     function() {
@@ -133,8 +124,7 @@ $("#easel2").hover(
 );
 
 
-// hover over table
-
+// hover over table //
 $("#table").hover(
 
     function() {
