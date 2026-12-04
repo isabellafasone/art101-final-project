@@ -28,30 +28,36 @@ $("#sound").on("ended", function () {
     $("#status").text("Finished.");
 });
 
+/*clickable items*/
 
-// clickables //
-$("#easel").click(function() { 
+$("#easel").click(function() {
     window.location.href = "painting.html";
 });
 
 $("#table").click(function() {
-    window.location.href = "gallery/gallery.html";
+    window.location.href = "sculpting.html";
 });
 
+
  // light turns on and off
+
 let lightsOn = true;
 
 
-// hover over light //
+// hover over light
+
 $("#light").hover(
-    
+
     function() {
+
         if (lightsOn === true) {
             $("#hover-text").text("Turn Off the Lights");
         } else {
             $("#hover-text").text("Turn On the Lights");
         }
-        $(this).css("filter", "brightness(1)");
+
+        $(this).css("filter", "drop-shadow(0 0 12px rgba(200, 140, 40, 0.8))");
+
     },
 
     function() {
@@ -65,7 +71,8 @@ $("#light").hover(
 );
 
 
-// click light //
+// click light
+
 $("#light").click(function() {
 
     lightsOn = !lightsOn;
@@ -81,14 +88,15 @@ $("#light").click(function() {
 });
 
 
- // hover over first easel //
+ // hover over first easel
+
 $("#easel").hover(
 
     function() {
 
         $("#hover-text").text("Paint");
 
-        $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
+        $(this).css("filter", "brightness(1) drop-shadow(0 0 8px rgba(200, 140, 40, 0.8))");
 
     },
 
@@ -102,36 +110,15 @@ $("#easel").hover(
 
 );
 
-// hover over second easel //
-$("#easel2").hover(
+// hover over door
+
+$("#door").hover(
 
     function() {
 
-        $("#hover-text").text("Draw");
+        $("#hover-text").text("See Gallery Works");
 
-        $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
-
-    },
-
-    function() {
-
-        $("#hover-text").text("");
-
-        $(this).css("filter", "");
-
-    }
-
-);
-
-
-// hover over table //
-$("#table").hover(
-
-    function() {
-
-        $("#hover-text").text("Smush clay");
-
-        $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
+        $(this).css("filter", "brightness(1) drop-shadow(0 0 10px rgba(53, 40, 16, 0.85))");
 
     },
 
