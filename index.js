@@ -34,8 +34,8 @@ $("#easel").click(function() {
     window.location.href = "painting.html";
 });
 
-$("#table").click(function() {
-    window.location.href = "sculpting.html";
+$("#door").click(function() {
+    window.location.href = "gallery.html";
 });
 
 
