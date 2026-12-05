@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Your Own Art</title>
+<link rel="stylesheet" href="painting.css">
+<script src="painting.js" defer></script>
+</head>
+<body>
+<main>
+<a class="back" href="index.html">← Return to Gallery</a>
+<h1>Create Your Own Art</h1>
+<p>Choose a painting style and become the artist!</p>
+<div class="tools" id="styles">
+<button type="button" data-style="freehand" class="active" aria-pressed="true">Freehand</button>
+<button type="button" data-style="watercolor" aria-pressed="false">Watercolor</button>
+<button type="button" data-style="pixel" aria-pressed="false">Pixel Art</button>
+</div>
+<div class="tools">
+<label>Color <input type="color" id="color" value="#8c3850"></label>
+<label>Brush size <input type="range" id="size" min="2" max="50" value="12"></label>
+<button type="button" id="eraser" aria-pressed="false">Eraser</button>
+<button type="button" id="clear">Clear</button>
+<button type="button" id="save">Save Painting</button>
+</div>
+<canvas id="canvas" width="900" height="500" aria-label="Painting canvas"></canvas>
+<p class="hint">Click and drag on the canvas to paint.</p>
+</main>
+</body>
+</html>
