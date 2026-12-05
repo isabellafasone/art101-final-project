@@ -35,7 +35,7 @@ $("#easel").click(function() {
 });
 
 $("#door").click(function() {
-    window.location.href = "gallery.html";
+    window.location.href = "gallery/gallery.html";
 });
 
 
