@@ -31,7 +31,7 @@ $("#sound").on("ended", function () {
 
 // clickables //
 $("#easel").click(function() { 
-    window.location.href = "painting.html";
+    window.location.href = "painting/painting.html";
 });
 
 $("#table").click(function() {
@@ -129,7 +129,7 @@ $("#table").hover(
 
     function() {
 
-        $("#hover-text").text("Smush clay");
+        $("#hover-text").text("Gallery");
 
         $(this).css("filter", "brightness(1) drop-shadow(0 0 15px white)");
 
