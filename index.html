@@ -1,53 +1,41 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Art Gallery Entrance</title>
+    <title>Create your own art</title>
     <link rel="stylesheet" href="index.css">
       <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="index.js" defer></script>
 </head>
 <body>
 
-    <!-- music -->
-    <div id="control-sound1">
-        <p><img src="control-sound/images/motzart.jpeg">
-            Motzart: Piano Quartet in G Minor
-        </p>
-        <audio id="sound"
-            src="control-sound/music/ES_Mozart_ Piano Quartet in G Minor, K. 478_ III. Rondo - Eric Jacobsen (5min).wav"
-            preload="metadata"></audio>
-        <div class="controls">
-            <button id="play-button" type="button">Play</button>
-            <button id="pause-button" type="button">Pause</button>
-            <button id="stop-button" type="button">Stop</button>
-        </div>
-        <p id="status" aria-live="polite">Not playing.</p>
-    </div>
-
     <!-- environment -->
 
     <div id="scene">
 
-        <img id="background" src="images/wallpaper.webp">
+        <img id="background" src="main-page/images/wallpaper.webp">
 
-        <img id="floor" src="images/floor.png">
+        <img id="background-paintings" src="main-page/images/background-paintings.png">
 
-        <img id="light" src="images/light1.png">
+        <img id="floor" src="main-page/images/floor.png">
 
-        <!-- scene objects -->
+        <img id="light" src="main-page/images/light1.png">
 
-<img id="pillar2" src="images/pillar2.png">
+        <-- interactive objects -->
 
-<img id="easel" src="images/easel.png">
+<img id="pillar" src="main-page/images/pillar.png">
 
-            <a href="painting/painting.html">
-                <img id="easel" src="DIY/images/easel.png">
-                <img id="easel.2" src="DIY/images/easel 2.png">
-            </a>
+<img id="pillar2" src="main-page/images/pillar2.png">
 
-<img id="background-paintings" src="images/background-paintings.png">
+<a href="painting/painting.html">
+<img id="easel" src="main-page/images/easel.png">
+<img id="easel.2" src="main-page/images/easel2.png">
+</a>
+
+<a href="gallery/gallery.html">
+<img id="table" src="main-page/images/table.png">
+</a>
 
 <!-- darkness overlay -->
 
@@ -61,13 +49,13 @@
 
         <div id="introduction">
 
-            <h1 id="welcome">Welcome to the Art Gallery!</h1>
+            <h1 id="welcome">Welcome to the Craft Area!</h1>
 
-            <h2>Paint your own work or check out ours!</h2>
+            <h2>Choose your medium!</h2>
 
         </div>
 
-<div id="vignette"></div>
+        <div id="environment-output"></div>
 
 </body>
 </html>
