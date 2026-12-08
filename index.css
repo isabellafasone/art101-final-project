@@ -1,4 +1,13 @@
-/* main scene */
+/* Page setup */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Main scene */
 #scene {
     position: relative;
     width: 100vw;
@@ -6,16 +15,18 @@
     overflow: hidden;
 }
 
-/* background */
+/* Background */
 #background {
     position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     z-index: 0;
 }
 
-/* floor */
+/* Floor */
 #floor {
     position: absolute;
     bottom: 0;
@@ -25,24 +36,26 @@
     z-index: 1;
 }
 
+/* Background paintings */
 #background-paintings {
     position: absolute;
-    bottom: 10;
+    bottom: 10px;
     left: 25%;
     width: 50%;
     z-index: 3;
 }
 
-/* light */
+/* Light */
 #light {
     position: absolute;
-    bottom: 10;
+    bottom: 10px;
     left: 42%;
     width: 15%;
     z-index: 3;
+    cursor: pointer;
 }
 
-/* left pillar */
+/* Left pillar */
 #pillar {
     position: absolute;
     bottom: 25%;
@@ -52,7 +65,7 @@
     z-index: 2;
 }
 
-/* right pillar */
+/* Right pillar */
 #pillar2 {
     position: absolute;
     bottom: 25%;
@@ -62,34 +75,29 @@
     z-index: 2;
 }
 
-/* first easel - left side */
+/* First easel - left side */
 #easel {
     position: absolute;
     bottom: 12%;
     left: 15%;
     width: 35%;
     z-index: 3;
+    cursor: pointer;
 }
 
-/* second easel - center left */
-#easel2 {
-    position: absolute;
-    bottom: 14%;
-    left: 23%;
-    width: 22%;
-    z-index: 3;
-}
-
-/* table - right side */
+/* Gallery entrance */
 #door {
     position: absolute;
-    bottom: 8%;
+    bottom: 12%;
     right: 20%;
-    width: 20%;
+    width: 16%;
     z-index: 3;
+    cursor: pointer;
+    filter: drop-shadow(3px 5px 5px rgba(0, 0, 0, 0.3));
+    transition: filter 0.3s;
 }
 
-/*darkness overlay*/
+/* Darkness overlay */
 #darkness {
     position: absolute;
     inset: 0;
@@ -99,18 +107,19 @@
     display: none;
 }
 
-/* introduction text */
+/* Introduction text */
 #introduction {
     position: absolute;
     top: 5%;
     left: 50%;
     transform: translateX(-50%);
     text-align: center;
-    color: rgb(0, 0, 0);
+    color: black;
     z-index: 5;
+    pointer-events: none;
 }
 
-/* hover text */
+/* Hover text */
 #hover-text {
     position: absolute;
     bottom: 5%;
@@ -118,5 +127,7 @@
     transform: translateX(-50%);
     color: white;
     font-size: 22px;
+    text-align: center;
     z-index: 6;
+    pointer-events: none;
 }
