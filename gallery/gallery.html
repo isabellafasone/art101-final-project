@@ -14,19 +14,28 @@
 
   <h1>Welcome to Our Art Gallery</h1>
 
-  <div id="control-sound2">
-        <p><img src="images/motzartconcerto copy.jpeg">
-            Motzart: Piano Concerto No. 23 in A Major
-        </p>
-        <audio id="sound" src="music/ES_Mozart_ Piano Concerto No. 23 in A major, K. 488_ III. Allegro assai - Mira Ma (5min) copy.wav" preload="metadata"></audio>
-        <div class="controls">
-            <button id="play-button" type="button">Play</button>
-            <button id="pause-button" type="button">Pause</button>
-            <button id="stop-button" type="button">Stop</button>
-        </div>
-        <p id="status" aria-live="polite">Not playing.</p>
-  </div>
+  <body>
 
+  <button id="back-button">← Go Back</button>
+
+    <div id="control-sound">
+
+    <img id="song-image" src="images/motzart.jpeg">
+
+    <p id="song-title">Play Classical Music</p>
+
+    <audio id="sound" src="music/song1.wav"></audio>
+
+    <div class="controls">
+        <button id="play-button">Play</button>
+        <button id="pause-button">Pause</button>
+        <button id="stop-button">Stop</button>
+        <button id="skip-button">Skip</button>
+    </div>
+
+    <p id="status">Not playing.</p>
+
+</div>
   <div class="gallery">
 
     <section class="artist-section">
@@ -39,6 +48,7 @@
           <img src="images/eytan2.jpg" alt="Eytan artwork 2">
           <img src="images/eytan3.jpg" alt="Eytan artwork 3">
           <img src="images/eytan4.jpg" alt="Eytan artwork 4">
+          
 
         </div>
 
@@ -80,6 +90,29 @@
 
         <button class="btn prev" onclick="moveSlide('issy', -1)">&#10094;</button>
         <button class="btn next" onclick="moveSlide('issy', 1)">&#10095;</button>
+      </div>
+
+    </section>
+
+     </section>
+
+    <section class="artist-section">
+      <h2>Elyse's Art Gallery</h2>
+
+      <div class="slider-container">
+        <div class="slider-track" id="elyse-track">
+
+          <img src="images/elyse2.jpeg" alt="Elyse artwork 2">
+          <img src="images/elyse3.jpeg" alt="Elyse artwork 3">
+          <img src="images/elyse4.jpeg" alt="Elyse artwork 4">
+          <img src="images/elyse5.jpeg" alt="Elyse artwork 5">
+          <img src="images/elyse6.jpeg" alt="Elyse artwork 6">
+          <img src="images/elyse7.jpeg" alt="Elyse artwork 7">
+
+        </div>
+
+        <button class="btn prev" onclick="moveSlide('elyse', -1)">&#10094;</button>
+        <button class="btn next" onclick="moveSlide('elyse', 1)">&#10095;</button>
       </div>
 
     </section>
