@@ -4,15 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Create your own art</title>
+
     <link rel="stylesheet" href="index.css">
-      <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="index.js" defer></script>
 </head>
+
 <body>
 
-    <!-- environment -->
-
     <div id="scene">
+
+        <!-- Environment -->
 
         <img id="background" src="main-page/images/wallpaper.webp">
 
@@ -20,42 +23,49 @@
 
         <img id="floor" src="main-page/images/floor.png">
 
+        <!-- Lighting -->
+
         <img id="light" src="main-page/images/light1.png">
 
-        <-- interactive objects -->
+        <!-- Pillars -->
 
-<img id="pillar" src="main-page/images/pillar.png">
+        <img id="pillar" src="main-page/images/pillar.png">
 
-<img id="pillar2" src="main-page/images/pillar2.png">
+        <img id="pillar2" src="main-page/images/pillar2.png">
 
-<a href="painting/painting.html">
-<img id="easel" src="main-page/images/easel.png">
-<img id="easel.2" src="main-page/images/easel2.png">
-</a>
+        <!-- Interactive easels -->
 
-<a href="gallery/gallery.html">
-<img id="door" src="main-page/images/door.png">
-</a>
+        <a href="painting/painting.html">
+            <img id="easel" src="main-page/images/easel.png">
+        </a>
 
-<!-- darkness overlay -->
+        <!-- Gallery entrance -->
 
-<div id="darkness"></div>
+        <a href="gallery/gallery.html">
+            <img id="door" src="main-page/images/door.png">
+        </a>
 
-        <!-- hover text -->
+        <!-- Darkness overlay -->
+
+        <div id="darkness"></div>
+
+        <!-- Hover text -->
 
         <p id="hover-text"></p>
 
-        <!-- opening dialogue -->
+        <!-- Opening dialogue -->
 
         <div id="introduction">
 
             <h1 id="welcome">Welcome to the Craft Area!</h1>
 
-            <h2>Choose your medium!</h2>
+            <h2 id="subtitle">Create your own art or check out ours!</h2>
 
         </div>
 
         <div id="environment-output"></div>
+
+    </div>
 
 </body>
 </html>
