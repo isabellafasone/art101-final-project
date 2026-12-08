@@ -5,9 +5,9 @@ let sound = $("#sound")[0];
 
 // List of songs.
 let songs = [
-    "music/song1.wav",
-    "music/song2.wav",
-    "music/song3.wav"
+    "sound/song1 copy.wav",
+    "sound/song2 copy.wav",
+    "sound/song3 copy.wav"
 ];
 
 //list of titles
@@ -18,9 +18,9 @@ let songTitles = [
 ];
 
 let songImages = [
-    "images/motzart.jpeg",
-    "images/motzartconcerto.jpeg",
-    "images/motzarttrio.jpeg"
+    "images/motzart copy.jpeg",
+    "images/motzartconcerto copy.jpeg",
+    "images/motzarttrio copy.jpeg"
 ];
 
 // Start with the first song.
