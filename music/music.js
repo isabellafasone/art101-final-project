@@ -70,7 +70,3 @@ $("#sound").on("pause", function () {
 $("#sound").on("ended", function () {
     $("#status").text("Finished.");
 });
-
-$("#back-button").click(function () {
-    window.location.href = "../index.html";
-});
