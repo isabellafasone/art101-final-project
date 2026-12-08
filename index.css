@@ -28,8 +28,8 @@
 #background-paintings {
     position: absolute;
     bottom: 10;
-    left: 42%;
-    width: 15%;
+    left: 25%;
+    width: 50%;
     z-index: 3;
 }
 
@@ -81,11 +81,11 @@
 }
 
 /* table - right side */
-#table {
+#door {
     position: absolute;
     bottom: 8%;
     right: 20%;
-    width: 25%;
+    width: 20%;
     z-index: 3;
 }
 
@@ -106,7 +106,7 @@
     left: 50%;
     transform: translateX(-50%);
     text-align: center;
-    color: rgb(121, 121, 121);
+    color: rgb(0, 0, 0);
     z-index: 5;
 }
 
